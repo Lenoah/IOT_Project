@@ -1,0 +1,20 @@
+{
+  "end_device_ids": {
+    "device_id": "noeud-2-carte",
+    "application_ids": { "application_id": "iot-sensor-project" }
+  },
+  "received_at": "2026-11-26T14:05:00.000Z",
+  "uplink_message": {
+    "f_port": 1,
+    "f_cnt": 3,
+    "frm_payload": "aGVsbG8=",
+    "rx_metadata": [
+      { "gateway_ids": { "gateway_id": "loraton-laveur" }, "rssi": -101, "snr": 2.5 }
+    ],
+    "settings": {
+      "data_rate": { "lora": { "bandwidth": 125000, "spreading_factor": 9 } },
+      "frequency": "868300000"
+    },
+    "consumed_airtime": "0.144384s"
+  }
+}

@@ -1,0 +1,4 @@
+# Outils de développement : tests et qualité du code
+-r requirements.txt
+pytest>=8.0             # tests automatiques
+ruff>=0.6               # formatage et vérification du style

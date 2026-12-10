@@ -1,0 +1,28 @@
+# Configuration des outils de qualité du backend.
+# - ruff format : met en forme le code (style unique, comme « black »)
+# - ruff check  : détecte les erreurs et les écarts aux bonnes pratiques
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = [
+    "E", "W",   # style PEP 8
+    "F",        # erreurs (variables inutilisées, imports manquants…)
+    "I",        # ordre des imports
+    "B",        # pièges courants (bugbear)
+    "UP",       # syntaxe Python moderne
+    "N",        # conventions de nommage
+    "SIM",      # simplifications possibles
+    "RUF",      # règles propres à ruff
+]
+ignore = [
+    "RUF001", "RUF002", "RUF003",  # caractères typographiques français (’, «, –) voulus
+]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

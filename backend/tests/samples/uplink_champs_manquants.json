@@ -1,0 +1,18 @@
+{
+  "end_device_ids": { "device_id": "mkr-wan-alex" },
+  "received_at": "2026-11-26T15:00:00Z",
+  "uplink_message": {
+    "f_port": 4,
+    "frm_payload": "Co0ADQ==",
+    "decoded_payload": {
+      "temperature": 27.01,
+      "status": "ok",
+      "alarm": true,
+      "env": { "co2": 512 }
+    },
+    "rx_metadata": [
+      { "gateway_ids": { "gateway_id": "loraton-laveur" } }
+    ],
+    "settings": { "data_rate": { "lora": { "spreading_factor": 12 } } }
+  }
+}

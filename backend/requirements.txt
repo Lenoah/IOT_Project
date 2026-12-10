@@ -1,0 +1,7 @@
+# Dépendances nécessaires pour faire tourner l'application
+fastapi>=0.115          # API web
+uvicorn[standard]>=0.30 # serveur web
+aiomqtt>=2.3            # client MQTT asynchrone (réception des uplinks TTN)
+pydantic-settings>=2.4  # lecture du fichier .env
+pyyaml>=6.0             # lecture de config.yaml
+httpx>=0.27             # requêtes HTTPS (Storage Integration)

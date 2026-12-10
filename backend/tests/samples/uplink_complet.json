@@ -1,0 +1,44 @@
+{
+  "end_device_ids": {
+    "device_id": "mkr-wan-alex",
+    "application_ids": { "application_id": "iot-sensor-project" },
+    "dev_eui": "A8610A3233000000",
+    "join_eui": "0000000000000000",
+    "dev_addr": "260B1234"
+  },
+  "correlation_ids": ["as:up:01JDEXAMPLE"],
+  "received_at": "2026-11-26T14:02:11.482917312Z",
+  "uplink_message": {
+    "session_key_id": "AZNnExampleOnly==",
+    "f_port": 4,
+    "f_cnt": 1284,
+    "frm_payload": "Co0ADQ==",
+    "decoded_payload": { "temperature": 27.01, "luminosity": 13 },
+    "rx_metadata": [
+      {
+        "gateway_ids": { "gateway_id": "loraton-laveur", "eui": "B827EBFFFE000000" },
+        "time": "2026-11-26T14:02:11.201Z",
+        "timestamp": 1234567890,
+        "rssi": -87,
+        "channel_rssi": -87,
+        "snr": 9.25,
+        "uplink_token": "ExampleToken",
+        "received_at": "2026-11-26T14:02:11.250Z"
+      },
+      {
+        "gateway_ids": { "gateway_id": "ttn-gw-voisine" },
+        "rssi": -112,
+        "channel_rssi": -112,
+        "snr": -4.5
+      }
+    ],
+    "settings": {
+      "data_rate": { "lora": { "bandwidth": 125000, "spreading_factor": 7, "coding_rate": "4/5" } },
+      "frequency": "868100000",
+      "timestamp": 1234567890
+    },
+    "received_at": "2026-11-26T14:02:11.276Z",
+    "consumed_airtime": "0.051456s",
+    "network_ids": { "net_id": "000013", "tenant_id": "ttn", "cluster_id": "eu1" }
+  }
+}

@@ -1,0 +1,25 @@
+# Secrets : la clé API TTN ne doit JAMAIS être versionnée
+.env
+
+# Base de données locale (données réelles ou de démo)
+data/*.db
+data/*.db-*
+*.sqlite
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+
+# Éditeurs / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Sauvegardes de l'historique (make backup)
+data/backups/

@@ -1,0 +1,80 @@
+# ─────────────────────────────────────────────────────────────
+# Configuration d'affichage (aucun secret ici, ce fichier est versionné)
+# ─────────────────────────────────────────────────────────────
+
+# Noms lisibles des nœuds. Un nœud absent de cette liste s'affiche quand même,
+# sous son identifiant TTN. Ajouter une ligne suffit à le renommer.
+devices:
+  mkr-wan-alex:
+    name: "Nœud 1 – Alex"
+  mkr-wan-francis:
+    name: "Nœud 2 – Francis"
+
+# Table des grandeurs mesurées (clés du decoded_payload).
+# Une clé inconnue est affichée avec des valeurs par défaut.
+#   label      : nom affiché
+#   unit       : unité
+#   icon       : nom d'icône Lucide (https://lucide.dev/icons)
+#   color      : couleur de la grandeur
+#   normal     : plage normale [min, max] (bande grisée sur les courbes)
+#   alert_above / alert_below : seuils d'alerte (facultatifs)
+#   decimals   : nombre de décimales affichées
+#   kind       : « state » pour un booléen (true/false, stocké en 1/0) ;
+#                absent = valeur numérique continue
+#   states     : pour un état, libellés de false puis de true
+metrics:
+  temperature:
+    label: "Température"
+    unit: "°C"
+    icon: thermometer
+    color: "#e8590c"
+    normal: [18, 26]
+    alert_above: 35
+    decimals: 1
+  luminosity:
+    label: "Luminosité"
+    unit: "lx"
+    icon: sun
+    color: "#f59f00"
+    normal: [0, 1000]
+    decimals: 0
+  humidity:
+    label: "Humidité"
+    unit: "%"
+    icon: droplets
+    color: "#1c7ed6"
+    normal: [30, 60]
+    alert_above: 70
+    decimals: 0
+  # Nœud 2 (mkr-wan-francis) : signal brut du capteur d'humidité, en %.
+  # Pas encore de plage normale : elle sera fixée après étalonnage du capteur.
+  humidity_signal_percent:
+    label: "Humidité (signal)"
+    unit: "%"
+    icon: droplet
+    color: "#0c8599"
+    decimals: 2
+  # Nœud 2 : booléen « vibration détectée ». 1 > 0 : alerte dès qu'une vibration est vue.
+  vibration_detected:
+    label: "Vibration"
+    kind: state
+    states: ["Aucune", "Détectée"]
+    icon: vibrate
+    color: "#d6336c"
+    alert_above: 0
+  co2:
+    label: "CO₂"
+    unit: "ppm"
+    icon: wind
+    color: "#5c7cfa"
+    normal: [400, 1000]
+    alert_above: 1500
+    decimals: 0
+  battery:
+    label: "Batterie"
+    unit: "V"
+    icon: battery
+    color: "#2f9e44"
+    normal: [3.3, 4.2]
+    alert_below: 3.3
+    decimals: 2
